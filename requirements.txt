@@ -1,6 +1,6 @@
 streamlit>=1.64
 pandas
-numpy
+numpy<2.6
 pillow
 plotly
 python-docx
